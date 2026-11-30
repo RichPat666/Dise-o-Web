@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrimonio Cultural: Obeliscos</title>
+
+    <style>
+        body {
+            font-family: Helvetica, sans-serif;
+            margin: 0;
+            background-color: #7e7db0;
+            color: #333;
+        }
+
+        header {
+            background-color: #d47c3d;
+            color: white;
+            text-align: left;
+            padding: 30px 25px;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        /* PESTAÑAS DE NAVEGACIÓN */
+        nav {
+            background-color: #e0bca2;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: black;
+            padding: 20px 30px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        nav button:hover,
+        nav button.activa {
+            background-color: #bdaca0;
+        }
+
+        /* SECCIONES */
+        .contenido {
+            display: none;
+            padding: 15 px;
+            max-width: 1100px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .contenido.activo {
+            display: block;
+        }
+
+        .introduccion {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* GALERÍA */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 25px 0;
+        }
+
+        .elemento {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .elemento img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .descripcion {
+            padding: 15px;
+        }
+
+        .descripcion h3 {
+            color: #b38160;
+        }
+
+        /* VIDEO */
+        .video {
+            text-align: center;
+        }
+
+        .video iframe {
+            width: 100%;
+            max-width: 700px;
+            aspect-ratio: 16 / 9;
+            border: none;
+        }
+
+        /* COMENTARIOS */
+        .comentario {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #684b38;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Patrimonio Cultural: Obeliscos en la ciudad</h1>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <button class="activa" onclick="mostrarPestana('galeria', this)">
+            Galería
+        </button>
+
+        <button onclick="mostrarPestana('historia', this)">
+            Historias 
+        </button>
+
+        <button onclick="mostrarPestana('video', this)">
+            Video
+        </button>
+
+        <button onclick="mostrarPestana('comentarios', this)">
+            Comentarios personales
+        </button>
+    </nav>
+
+    <!-- PESTAÑA 1: GALERÍA -->
+    <section id="galeria" class="contenido activo">
+
+        <div class="introduccion">
+            <h2>Conoce el patrimonio cultural de la ciudad</h2>
+
+            <p>
+                Esta galería reúne algunos ejemplos de los obeliscos
+                erigidos en la ciudad de Monterrey y su área metropolitana,
+                destacando su importancia histórica y social.
+                Cada elemento representa una parte de nuestra memoria colectiva.
+            </p>
+
+            <p>
+                El equipo está conformado por los gestores culturales
+                Martha Patricia Guevara Ibarra y Ricardo Hernández Ortiz,
+                estudiantes en la licenciatura de Edición y Gestión de la Cultura.
+            </p>
+        </div>
+
+        <main class="galeria">
+
+            <article class="elemento">
+                <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=600"
+                     alt="Arquitectura histórica">
+                <div class="descripcion">
+                    <h3>Obelisco 1</h3>
+                    <p>Colocar la historia y ubicación del obelisco.</p>
+                </div>
+            </article>
+
+            <article class="elemento">
+                <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600"
+                     alt="Obra de arte">
+                <div class="descripcion">
+                    <h3>Obelisco 2</h3>
+                    <p>Colocar la historia y ubicación del obelisco 2.</p>
+                </div>
+            </article>
+
+            <article class="elemento">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600"
+                     alt="Pintura artística">
+                <div class="descripcion">
+                    <h3>Obelisco 3</h3>
+                    <p>Colocar la historia y ubicación del obelisco 3.</p>
+                </div>
+            </article>
+
+            <article class="elemento">
+                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600"
+                     alt="Presentación musical">
+                <div class="descripcion">
+                    <h3>Obelisco 4</h3>
+                    <p>Colocar historia y ubicación del obelisco 4.</p>
+                </div>
+            </article>
+
+        </main>
+    </section>
+
+    <!-- PESTAÑA 2: HISTORIA -->
+    <section id="historia" class="contenido">
+
+        <h2>Historia de los obeliscos</h2>
+
+        <p>
+            En este apartado se presenta una aproximación histórica
+            a los obeliscos de Monterrey y su área metropolitana.
+            Estos monumentos forman parte del paisaje urbano y
+            constituyen elementos que permiten reconocer distintos
+            acontecimientos, personajes y procesos históricos.
+        </p>
+
+        
+
+    </section>
+
+    <!-- PESTAÑA 3: VIDEO -->
+    <section id="video" class="contenido">
+
+        <h2>Video: Los obeliscos de Monterrey</h2>
+
+        <div class="video">
+            <p>
+                Conoce más sobre el patrimonio monumental de la ciudad
+                a través del siguiente material audiovisual.
+            </p>
+
+            <!-- Sustituye VIDEO_ID por el identificador de YouTube -->
+            <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="Video sobre los obeliscos"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </section>
+
+    <!-- PESTAÑA 4: COMENTARIOS -->
+    <section id="comentarios" class="contenido">
+
+        <h2>Comentarios personales</h2>
+
+        <div class="comentario">
+            <h3>Reflexiones </h3>
+
+            <p>
+              <h3> Ricardo: </h3> Aprender a escribir en código html fue sin duda una actividad que me permitió entender el diseño web de una forma procedural y consciente. Algo tan sencillo como un portal con pocas entradas e información fue toda una odisea para mi pero que sin duda es un aprendizaje que espero aplicar en mi campo de conocimiento. 
+            </p>
+
+            <p>
+                <h3> Patricia: </h3> 
+            </p>
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- JAVASCRIPT PARA CAMBIAR DE PESTAÑA -->
+    <script>
+        function mostrarPestana(id, boton) {
+
+            // Ocultar todas las secciones
+            let secciones = document.querySelectorAll('.contenido');
+
+            secciones.forEach(function(seccion) {
+                seccion.classList.remove('activo');
+            });
+
+            // Quitar selección de todos los botones
+            let botones = document.querySelectorAll('nav button');
+
+            botones.forEach(function(b) {
+                b.classList.remove('activa');
+            });
+
+            // Mostrar sección seleccionada
+            document.getElementById(id).classList.add('activo');
+
+            // Activar botón seleccionado
+            boton.classList.add('activa');
+        }
+    </script>
+
+</body>
+</html>
